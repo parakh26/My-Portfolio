@@ -1,0 +1,9 @@
+{
+  "name": "Parakh Awasthi Portfolio",
+  "short_name": "Parakh Portfolio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffbd39"
+}
